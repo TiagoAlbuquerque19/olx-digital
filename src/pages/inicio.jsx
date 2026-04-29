@@ -1,14 +1,15 @@
 import { useEffect, useState } from "react";
 import Anuncios from "../components/Anuncios";
 import Footer from "../components/Footer";
+import { Link } from "react-router-dom";
 
 export default function InicioPage() {
   const [state, setState] = useState(false);
 
   // Replace javascript:void(0) paths with your paths
   const navigation = [
-    { title: "Anúncios", path: "javascript:void(0)" },
-    { title: "Meus Anúncios", path: "javascript:void(0)" },
+    { title: "Anúncios", path: "/" },
+    { title: "Meus Anúncios", path: "/meus-anuncios" },
     { title: "Política de uso", path: "javascript:void(0)" },
     { title: "Fale conosco", path: "javascript:void(0)" },
   ];
@@ -79,9 +80,9 @@ export default function InicioPage() {
               {navigation.map((item, idx) => {
                 return (
                   <li key={idx} className="text-gray-700 hover:text-gray-900">
-                    <a href={item.path} className="block">
+                    <Link to={item.path} className="block">
                       {item.title}
-                    </a>
+                    </Link>
                   </li>
                 );
               })}
