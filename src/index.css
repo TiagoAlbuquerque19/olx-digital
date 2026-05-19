@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -109,3 +110,6 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+=======
+@import "tailwindcss";
+>>>>>>> 351fe124212db69cf89d969003962795f51c5c94
